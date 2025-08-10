@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Abelandroyd Editions - Edición profesional de fotos con calidad y detalle">
+    <title>Abelandroyd Editions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #222, #555);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .services, .gallery, .contact {
+            background: white;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #222;
+            border-bottom: 2px solid #f39c12;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        .gallery-images {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .gallery-images img {
+            width: calc(33% - 10px);
+            border-radius: 5px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        form input, form textarea, form button {
+            margin-bottom: 15px;
+            padding: 10px;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form button {
+            background: #f39c12;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        form button:hover {
+            background: #e67e22;
+        }
+        @media (max-width: 768px) {
+            .gallery-images img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Abelandroyd Editions</h1>
+    <p>Edición profesional de fotos con calidad y detalle</p>
+</header>
+
+<section class="services">
+    <h2>Servicios</h2>
+    <ul>
+        <li>Retoque de retratos</li>
+        <li>Cambio y edición de fondos</li>
+        <li>Retoque y mejora de colores</li>
+        <li>Restauración de fotos antiguas</li>
+        <li>Edición para redes sociales y e-commerce</li>
+    </ul>
+</section>
+
+<section class="gallery">
+    <h2>Galería</h2>
+    <div class="gallery-images">
+        <img src="img/foto1.jpg" alt="Ejemplo antes/después">
+        <img src="img/foto2.jpg" alt="Ejemplo antes/después">
+        <img src="img/foto3.jpg" alt="Ejemplo antes/después">
+    </div>
+    <p>*Puedes reemplazar estas imágenes por tus trabajos reales en la carpeta "img"*</p>
+</section>
+
+<section class="contact">
+    <h2>Contacto</h2>
+    <form action="mailto:abelardo.ferrer89@gmail.com" method="POST" enctype="text/plain">
+        <input type="text" name="name" placeholder="Tu nombre" required>
+        <input type="email" name="email" placeholder="Tu email" required>
+        <textarea name="message" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+        <button type="submit">Enviar mensaje</button>
+    </form>
+</section>
+
+<footer style="text-align:center; padding: 20px; background:#222; color:white;">
+    &copy; 2025 Abelandroyd Editions - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
